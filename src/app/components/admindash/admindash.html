@@ -1,0 +1,61 @@
+<!-- Top Navbar -->
+<nav class="top-navbar">
+  <div class="menu-btn" (click)="toggleSidebar()">☰</div>
+  
+  <div class="logo">Hospital Management System</div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+  </div>
+
+  <div class="nav-links">
+    <a routerLink="/appointmentlist">Appointments</a>
+  </div>
+   <div class="nav-links">
+    <a routerLink="/welcomedash">Main-Dashboard</a>
+  </div>
+
+  <div class="nav-right">
+    <div class="notification">
+      <span class="badge">4</span>
+    </div>
+    <div class="profile">
+      <img src="https://i.pravatar.cc/40" alt="profile">
+      <span class="username">Admin</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="content">
+  <h1>Welcome to Hospital Management Dashboard</h1>
+  <p>Here you can manage doctors, patients, and appointments.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Patient id</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Blood</th>
+        <th>Prescription</th>
+        <th>Dose</th>
+        <th>Urgency</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let patient of patients">
+        <td>{{patient.id}}</td>
+        <td>{{patient.name}}</td>
+        <td>{{patient.age}}</td>
+        <td>{{patient.blood}}</td>
+        <td>{{patient.prescription}}</td>
+        <td>{{patient.dose}}</td>
+        <td>{{patient.urgency}}</td>
+        <td>
+          <button (click)="deletePatient(patient.id)" class="btn btn-danger">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</main>

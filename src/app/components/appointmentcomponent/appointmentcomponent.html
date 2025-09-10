@@ -1,0 +1,50 @@
+<!-- Top Navbar -->
+<nav class="top-navbar">
+  <div class="logo">Hospital Management System</div>
+
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+  </div>
+
+  <div class="nav-links">
+    <a routerLink="/admindash">Dashboard</a>
+    <a routerLink="/addappointment">Add Appointment</a>
+  </div>
+
+  <div class="nav-right">
+    <div class="notification">
+      <span class="badge">4</span>
+    </div>
+    <div class="profile">
+      <img src="https://i.pravatar.cc/40" alt="profile">
+      <span class="username">Admin</span>
+    </div>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="content">
+  <p>Appointment</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Patient id</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Symptom</th>
+        <th>Number</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let appointment of appointments">
+        <td>{{appointment.id}}</td>
+        <td>{{appointment.name}}</td>
+        <td>{{appointment.age}}</td>
+        <td>{{appointment.symptoms}}</td>
+        <td>{{appointment.number}}</td>
+        <td><button (click)="deleteAppointment(appointment.id)">Delete</button></td>
+      </tr>
+    </tbody>
+  </table>
+</main>

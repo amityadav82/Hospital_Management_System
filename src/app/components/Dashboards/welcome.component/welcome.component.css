@@ -1,0 +1,178 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@500&family=Aladin&display=swap');
+
+/* General */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f9f9f9;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+.header {
+  background: #0b3c3f;
+  color: #fff;
+  width: 100%;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  padding: 20px 60px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  font-family: 'Aladin', cursive;
+  color: #fff;
+}
+
+.switches {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  background: none;
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #ff6600;
+  color: #fff;
+}
+
+.create {
+  background: #fff;
+  color: #000;
+}
+
+.create:hover {
+  background: #ff6600;
+  color: #fff;
+}
+
+/* Main Banner */
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.main .text h1 {
+  font-size: 36px;
+  font-family: 'Aladin', cursive;
+}
+
+.main .text h5 {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: normal;
+  color: #ccc;
+}
+
+.main img {
+  width: 250px;
+  height: auto;
+  animation: float 3s infinite ease-in-out;
+}
+
+/* Float Animation */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Marquee */
+.marquee {
+  color: #0a3a34;
+  font-size: 16px;
+  padding: 10px;
+  margin: 20px auto;
+  width: 90%;
+  border-radius: 10px;
+  background: #b7f0f1;
+}
+
+/* Services Section */
+.section-bg {
+  padding: 50px 20px;
+  background: #f0fcfb;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #37517e;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  height: 280px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #073030;
+}
+
+.circle {
+  border-radius: 50%;
+  background: #f8f8f8;
+  padding: 20px;
+}
+
+.circle img {
+  width: 100px;
+  height: 100px;
+}

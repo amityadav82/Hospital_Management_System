@@ -1,0 +1,61 @@
+<div class="content">
+  <!-- Header Section -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">Smart HealthCare System</div>
+      <div class="switches">
+        <button class="btn" routerLink="/"><i class="fa fa-home"></i> Home</button>
+        <button class="btn" onclick="location.href='#services';"><i class="fa fa-cog"></i> Services</button>
+        <button class="btn" routerLink="/admindash"><i class="fa fa-sign-in"></i> Login</button>
+        <button class="btn create" routerLink="/registration"><i class="fa fa-user-plus"></i> Create Account</button>
+      </div>
+    </nav>
+
+    <div class="main">
+      <div class="text">
+        <h1>Smart HealthCare System</h1>
+        <h5>Developed by - Amit Yadav</h5>
+      </div>
+      <div class="image">
+        <img src="assets/img/healthcaresystem.png" alt="Healthcare System">
+      </div>
+    </div>
+  </header>
+
+  <!-- Marquee -->
+  <marquee class="marquee"><i class="fa fa-bell"></i> Stay Home !!! Stay Safe !!!</marquee>
+
+  <!-- Services Section -->
+  <main id="main">
+    <section id="services" class="services section-bg">
+      <div class="container">
+        <div class="section-title">
+          <h2>Three Different Logins with New Registration</h2>
+        </div>
+
+        <div class="details">
+          <div class="card" (click)="navigate()">
+            <h2>Admin Login</h2>
+            <div class="circle">
+              <img src="assets/img/healthcaresystem.png" alt="Admin">
+            </div>
+          </div>
+
+          <div class="card" (click)="navigate()">
+            <h2>Doctor Login</h2>
+            <div class="circle">
+              <img src="assets/img/maledoctor.png" alt="Doctor">
+            </div>
+          </div>
+
+          <div class="card" (click)="navigate()">
+            <h2>User Login</h2>
+            <div class="circle">
+              <img src="assets/img/maleuser.png" alt="User">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
